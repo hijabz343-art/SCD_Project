@@ -1,0 +1,70 @@
+{
+    "rules": [],
+    "exclusions": {
+        "folders": [
+            ".git",
+            "node_modules",
+            "venv",
+            "__pycache__"
+        ],
+        "extensions": [
+            ".tmp",
+            ".log"
+        ]
+    },
+    "categories": {
+        "Images": [
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".gif",
+            ".svg",
+            ".bmp"
+        ],
+        "Documents": [
+            ".pdf",
+            ".docx",
+            ".doc",
+            ".txt",
+            ".xlsx",
+            ".xls",
+            ".pptx",
+            ".csv"
+        ],
+        "Videos": [
+            ".mp4",
+            ".mkv",
+            ".avi",
+            ".mov",
+            ".wmv"
+        ],
+        "Audio": [
+            ".mp3",
+            ".wav",
+            ".flac",
+            ".aac"
+        ],
+        "Archives": [
+            ".zip",
+            ".rar",
+            ".7z",
+            ".tar",
+            ".gz"
+        ],
+        "SourceCode": [
+            ".py",
+            ".js",
+            ".html",
+            ".css",
+            ".java",
+            ".cpp",
+            ".c",
+            ".go",
+            ".rs"
+        ]
+    },
+    "size_thresholds": {
+        "small_mb": 5,
+        "medium_mb": 50
+    }
+}
